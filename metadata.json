@@ -1,0 +1,6 @@
+{
+  "name": "Lia AI",
+  "description": "Voice-first personal AI companion in Hindi, Hinglish, and English with 10 personalities, real-time Gemini Live voice, phone actions, and 3D Website Forge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
